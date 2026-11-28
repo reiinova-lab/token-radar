@@ -1,0 +1,11 @@
+{
+  "name": "token-radar",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts --input ../token-radar-01-kit/input/snapshot.json",
+    "shots": "node tools/shoot.mjs --cdp 127.0.0.1:9222 --out screenshots --dashboard dashboard --data out/data.js"
+  }
+}
