@@ -112,7 +112,7 @@ function checkScreenshots(): string[] {
 
 const dashboardFiles = checkDashboard();
 const shots = checkScreenshots();
-if (existsSync(out)) rmSync(out, { recursive: true, force: true });
+if (existsSync(out)) { try { rmSync(out, { recursive: true, force: true, maxRetries: 3 }); } catch { /* an unwritable or mounted output dir is written into, not removed */ } }
 mkdirSync(out, { recursive: true });
 
 // The board first, then the page's own dataset: both read the same scored rows, so the page can

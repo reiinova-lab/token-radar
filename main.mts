@@ -14,8 +14,8 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync,
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { boardIssue, buildRadar, dataScript, parseSnapshot, SnapshotError } from './lib/model.mts';
-import { buildDossier } from './vendor/makefun-board.mjs';
+import { boardIssue, buildRadar, dataScript, parseSnapshot, SnapshotError } from './lib/model.ts';
+import { buildDossier } from './vendor/makefun-board.ts';
 
 /** The repository root, from this file's own URL, so the run does not depend on the cwd. */
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -112,7 +112,7 @@ function checkScreenshots(): string[] {
 
 const dashboardFiles = checkDashboard();
 const shots = checkScreenshots();
-if (existsSync(out)) rmSync(out, { recursive: true, force: true });
+if (existsSync(out)) { try { rmSync(out, { recursive: true, force: true, maxRetries: 3 }); } catch { /* an unwritable or mounted output dir is written into, not removed */ } }
 mkdirSync(out, { recursive: true });
 
 // The board first, then the page's own dataset: both read the same scored rows, so the page can
