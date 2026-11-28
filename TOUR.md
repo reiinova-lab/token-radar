@@ -12,7 +12,7 @@ build.
 
 ## 2. The model
 
-`lib/model.ts` turns a record into a number. The float term (`tvl x 0.22`, $25k floor) sets how much
+`lib/model.mts` turns a record into a number. The float term (`tvl x 0.22`, $25k floor) sets how much
 capital a launch has to hold up. Momentum is the clamped seven-day change, a fall scored at 0.7 of its
 size because money leaves faster than it returns. Maturity is the time with no token over 730 days,
 floored at 0.55 so a fresh listing is not buried. Category is a tailwind from `CATEGORY_TAILWIND`, from

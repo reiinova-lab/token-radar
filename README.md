@@ -14,7 +14,7 @@ that reads the snapshot's own figures, never a hand-kept list of names.
 
 ```sh
 mkdir -p out
-MAKEFUN_OUTPUT_DIR=out node main.ts --input <kit>/input/snapshot.json
+MAKEFUN_OUTPUT_DIR=out node main.mts --input <kit>/input/snapshot.json
 ```
 
 Inside the grader the sealed input is `/input/snapshot.json` and the output is `/output`, so no flag is
@@ -66,9 +66,9 @@ page, and a written log. Capital and hold time follow TVL and age, so the plan s
 
 ## Files
 
-- `main.ts`: the program, reads the snapshot and writes the board, dashboard, screenshots and dossier
+- `main.mts`: the program, reads the snapshot and writes the board, dashboard, screenshots and dossier
 - `lib/model.ts`: parsing, the model, the plans, the board and its gate checks
-- `vendor/makefun-board.ts`: the kit's own dossier library, vendored byte for byte
+- `vendor/makefun-board.mjs`: the kit's own dossier library, vendored byte for byte
 - `dashboard/`, `screenshots/`: the page and its three captures
 - `tools/shoot.mjs`: the offline renderer that captured them
 
