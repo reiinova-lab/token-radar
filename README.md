@@ -1,4 +1,10 @@
-# Token Radar, the launch desk view
+# token-radar
+
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/reiinova-lab/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/reiinova-lab/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
+Ranks pre-token protocols by the launch value a market would pay for them, from one sealed DefiLlama snapshot: float, momentum, maturity and a category tailwind, each row carrying its whole equation and a six-step farm plan.
 
 Token Radar ranks the pre-token protocols worth farming next, on one sealed DefiLlama snapshot, and gives
 each one a farm plan you can actually run. It is one Node 22 program, a static dashboard and a model
@@ -67,3 +73,7 @@ page, and a written log. Capital and hold time follow TVL and age, so the plan s
 - `tools/shoot.mjs`: the offline renderer that captured them
 
 MIT licensed.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
